@@ -14,6 +14,12 @@ const DISCORD_TOKEN = process.env.DISCORD_TOKEN;
 const SHOP_CHANNEL_ID = process.env.SHOP_CHANNEL_ID;
 const API_KEY = process.env.API_KEY;
 
+if (!DISCORD_TOKEN || !SHOP_CHANNEL_ID || !API_KEY) {
+  console.error("Missing env vars: DISCORD_TOKEN, SHOP_CHANNEL_ID, API_KEY");
+  process.exit(1);
+}
+
+
 // ===============================
 
 const PORT = 3000;
